@@ -22,7 +22,7 @@ This project documents the prerequisites, installation, and configuration of the
 - Install the osTicket Requirements
 - Install osTicket itself
 - Do the after-installation configuration of osTicket
-- Explore osTicket as a Help Desk Professional (Create, Interact, and close Tickets
+- Explore osTicket as a Help Desk Professional (Create, Interact, and close Tickets)
 
 <h2>Installation Steps</h2>
 
